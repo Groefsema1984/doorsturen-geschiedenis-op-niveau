@@ -1,3 +1,3 @@
 # Doorsturen
 
-geschiedenis-op-niveau.nl stuurt bezoekers door naar https://geschiedenisopniveau.nl (GitHub Pages).
+geschiedenis-op-niveau.nl stuurt bezoekers door naar https://op-niveau.nl (GitHub Pages).
